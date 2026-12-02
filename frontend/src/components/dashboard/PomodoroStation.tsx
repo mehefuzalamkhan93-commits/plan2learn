@@ -88,11 +88,11 @@ export default function PomodoroStation() {
       <motion.button
         {...buttonTapProps}
         onClick={handleEnterFocus}
-        className="flex items-center justify-center gap-2 rounded-xl border border-indigo-400/25 bg-indigo-500/12 px-4 py-3 text-sm font-semibold text-indigo-100 transition-colors hover:bg-indigo-500/18 light:bg-indigo-600 light:text-white light:border-indigo-600 light:hover:bg-indigo-500"
+        className="flex flex-1 min-w-[165px] items-center justify-center gap-2 rounded-xl border border-indigo-400/25 bg-indigo-500/12 px-3.5 py-2.5 2xl:px-4 2xl:py-3 text-xs sm:text-sm font-semibold text-indigo-100 whitespace-nowrap transition-colors hover:bg-indigo-500/18 light:bg-indigo-600 light:text-white light:border-indigo-600 light:hover:bg-indigo-500"
       >
-        <Focus className="h-4 w-4" />
+        <Focus className="h-4 w-4 shrink-0" />
         <span>Enter Focus Mode</span>
-        <ArrowRight className="h-4 w-4" />
+        <ArrowRight className="h-4 w-4 shrink-0" />
       </motion.button>
     );
   };
@@ -200,7 +200,7 @@ export default function PomodoroStation() {
         </div>
       </div>
 
-      <div className="mt-4 flex items-center gap-2">
+      <div className="mt-4 flex flex-wrap items-center gap-2">
         {renderPrimaryAction()}
 
         {(pomodoro.status !== 'IDLE' || !isStudy) && (

@@ -147,9 +147,9 @@ export default function DashboardPage() {
         />
       </div>
 
-      {/* ===== DESKTOP DASHBOARD (>= 1024px, 100% UNCHANGED) ===== */}
+      {/* ===== DESKTOP DASHBOARD (>= 1024px) ===== */}
       <div
-        className="hidden lg:block relative z-10 w-full max-w-[1840px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 2xl:px-12 py-6 sm:py-8 lg:py-9 xl:py-10 space-y-7 sm:space-y-8 xl:space-y-10 animate-fade-in"
+        className="hidden lg:block relative z-10 w-full max-w-[1840px] mx-auto px-4 sm:px-6 lg:px-6 xl:px-8 2xl:px-12 py-4 lg:py-5 xl:py-6 2xl:py-9 space-y-4 lg:space-y-5 xl:space-y-6 2xl:space-y-9 animate-fade-in"
       >
         <DashboardHeader
           userName={user?.full_name || userProfile?.name || 'Student'}
@@ -167,13 +167,13 @@ export default function DashboardPage() {
           retentionPercent={readinessScore?.probability ?? 0}
         />
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-7 xl:gap-8 2xl:gap-10 items-start">
-          <main className="lg:col-span-8 xl:col-span-8 space-y-7 xl:space-y-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-5 xl:gap-6 2xl:gap-10 items-start">
+          <main className="lg:col-span-8 xl:col-span-8 min-w-0 space-y-4 lg:space-y-5 xl:space-y-6 2xl:space-y-8">
             <StudySchedule onRateTask={handleRateTask} schedule={scheduleForComponents} />
             <ReviewQueue onSelectReview={handleSelectReview} items={reviewQueue} />
             <StudyResources />
           </main>
-          <aside className="lg:col-span-4 xl:col-span-4 space-y-7 xl:space-y-8">
+          <aside className="lg:col-span-4 xl:col-span-4 min-w-0 space-y-4 lg:space-y-5 xl:space-y-6 2xl:space-y-8">
             <PomodoroStation />
             <MasteryPanel subjects={masterySubjects} />
             <StreakWidget streak={streak} />

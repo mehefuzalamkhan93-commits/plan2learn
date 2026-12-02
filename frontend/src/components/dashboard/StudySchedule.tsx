@@ -48,26 +48,26 @@ export default function StudySchedule({ onRateTask, schedule }: StudySchedulePro
       className="rounded-2xl bg-zinc-900/40 backdrop-blur-md border border-white/[0.08] light:bg-white light:border-slate-200 overflow-hidden"
     >
       {/* Header */}
-      <div className="p-5 sm:p-6 xl:p-7 border-b border-white/[0.08] light:border-slate-200 flex items-center justify-between gap-4">
-        <div>
-          <div className="flex items-center gap-3">
-            <h2 className="text-lg sm:text-xl xl:text-2xl font-semibold text-zinc-100 light:text-slate-900">
+      <div className="p-4 sm:p-5 2xl:p-7 border-b border-white/[0.08] light:border-slate-200 flex items-center justify-between gap-4">
+        <div className="min-w-0">
+          <div className="flex flex-wrap items-center gap-2.5 2xl:gap-3">
+            <h2 className="text-base sm:text-lg 2xl:text-2xl font-semibold text-zinc-100 light:text-slate-900">
               Today&apos;s Study Schedule
             </h2>
             <span className="text-xs font-mono px-2.5 py-1 rounded-full bg-zinc-800/80 text-zinc-300 border border-white/[0.06] light:bg-slate-100 light:text-slate-700 light:border-slate-200">
               {completedCount} of {todaySchedule.length} completed
             </span>
           </div>
-          <p className="text-sm xl:text-[15px] text-zinc-400 mt-1.5 light:text-slate-500">
+          <p className="text-xs sm:text-sm 2xl:text-[15px] text-zinc-400 mt-1 2xl:mt-1.5 light:text-slate-500">
             Focus sessions scheduled for today
           </p>
         </div>
 
-        <div className="flex items-center gap-3">
-          <div className="text-sm sm:text-base xl:text-lg font-mono font-semibold text-zinc-200 hidden sm:block light:text-slate-700">
+        <div className="flex items-center gap-3 shrink-0">
+          <div className="text-sm sm:text-base 2xl:text-lg font-mono font-semibold text-zinc-200 hidden sm:block light:text-slate-700">
             {progressPercent}%
           </div>
-          <div className="w-28 sm:w-36 xl:w-44 h-2 bg-zinc-800/80 light:bg-slate-200 rounded-full overflow-hidden hidden sm:block">
+          <div className="w-24 sm:w-32 2xl:w-44 h-2 bg-zinc-800/80 light:bg-slate-200 rounded-full overflow-hidden hidden sm:block">
             <motion.div
               initial={{ width: 0 }}
               animate={{ width: `${progressPercent}%` }}
@@ -79,9 +79,9 @@ export default function StudySchedule({ onRateTask, schedule }: StudySchedulePro
       </div>
 
       {/* Task List with layout animation */}
-      <div className="divide-y divide-white/[0.05]">
+      <div className="divide-y divide-white/[0.05] light:divide-slate-200/80">
         {todaySchedule.length === 0 ? (
-          <div className="p-10 text-center text-zinc-400 text-sm light:text-slate-500">
+          <div className="p-7 2xl:p-10 text-center text-zinc-400 text-sm light:text-slate-500">
             No study sessions scheduled for today.
           </div>
         ) : (

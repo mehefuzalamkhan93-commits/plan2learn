@@ -1029,32 +1029,32 @@ html.light,
 }
 
 /* --- Top Navigation Header --- */
-html.light header,
-[data-theme="light"] header {
+html.light header:not([data-dashboard-header]),
+[data-theme="light"] header:not([data-dashboard-header]) {
   background-color: rgba(255, 255, 255, 0.94) !important;
   border-bottom: 1px solid #e2e8f0 !important;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
 }
 
-html.light header .text-white,
-[data-theme="light"] header .text-white {
+html.light header:not([data-dashboard-header]) .text-white,
+[data-theme="light"] header:not([data-dashboard-header]) .text-white {
   color: #0f172a !important;
 }
 
-html.light header button,
-html.light header a,
-[data-theme="light"] header button,
-[data-theme="light"] header a {
+html.light header:not([data-dashboard-header]) button,
+html.light header:not([data-dashboard-header]) a,
+[data-theme="light"] header:not([data-dashboard-header]) button,
+[data-theme="light"] header:not([data-dashboard-header]) a {
   background-color: #ffffff !important;
   border-color: #e2e8f0 !important;
   color: #334155 !important;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03) !important;
 }
 
-html.light header button:hover,
-html.light header a:hover,
-[data-theme="light"] header button:hover,
-[data-theme="light"] header a:hover {
+html.light header:not([data-dashboard-header]) button:hover,
+html.light header:not([data-dashboard-header]) a:hover,
+[data-theme="light"] header:not([data-dashboard-header]) button:hover,
+[data-theme="light"] header:not([data-dashboard-header]) a:hover {
   background-color: #f8fafc !important;
   color: #0f172a !important;
   border-color: #cbd5e1 !important;

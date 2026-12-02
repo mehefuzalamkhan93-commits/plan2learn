@@ -40,23 +40,23 @@ export default function ReviewQueue({ onSelectReview, items }: ReviewQueueProps)
       className="rounded-2xl bg-white dark:bg-zinc-900/40 backdrop-blur-md border border-slate-200/80 dark:border-white/[0.08] shadow-sm dark:shadow-none overflow-hidden"
     >
       {/* Header */}
-      <div className="p-5 sm:p-6 xl:p-7 border-b border-slate-200/80 dark:border-white/[0.08] flex items-center justify-between gap-4">
-        <div>
-          <div className="flex items-center gap-3">
-            <h2 className="text-lg sm:text-xl xl:text-2xl font-semibold text-slate-900 dark:text-zinc-100">
+      <div className="p-4 sm:p-5 2xl:p-7 border-b border-slate-200/80 dark:border-white/[0.08] flex items-center justify-between gap-4">
+        <div className="min-w-0">
+          <div className="flex flex-wrap items-center gap-2.5 2xl:gap-3">
+            <h2 className="text-base sm:text-lg 2xl:text-2xl font-semibold text-slate-900 dark:text-zinc-100">
               Spaced Repetition Queue
             </h2>
             <span className="text-xs font-mono px-2.5 py-1 rounded-full bg-slate-100 dark:bg-zinc-800/80 text-slate-700 dark:text-zinc-300 border border-slate-200 dark:border-white/[0.06]">
               {pendingCount} due
             </span>
           </div>
-          <p className="text-sm xl:text-[15px] text-slate-500 dark:text-zinc-400 mt-1.5">
+          <p className="text-xs sm:text-sm 2xl:text-[15px] text-slate-500 dark:text-zinc-400 mt-1 2xl:mt-1.5">
             Active recall intervals based on memory decay
           </p>
         </div>
 
-        <div className="flex items-center gap-2 text-sm xl:text-[15px] text-slate-500 dark:text-zinc-400">
-          <Layers className="w-4 h-4 xl:w-5 xl:h-5 text-slate-400 dark:text-zinc-400" />
+        <div className="flex items-center gap-2 shrink-0 text-xs sm:text-sm 2xl:text-[15px] text-slate-500 dark:text-zinc-400">
+          <Layers className="w-4 h-4 2xl:w-5 2xl:h-5 text-slate-400 dark:text-zinc-400" />
           <span>
             {items.length} topics
           </span>
@@ -66,7 +66,7 @@ export default function ReviewQueue({ onSelectReview, items }: ReviewQueueProps)
       {/* Review Items List */}
       <div className="divide-y divide-slate-200/80 dark:divide-white/[0.05]">
         {items.length === 0 ? (
-          <div className="p-10 text-center text-slate-500 dark:text-zinc-400 text-sm">
+          <div className="p-7 2xl:p-10 text-center text-slate-500 dark:text-zinc-400 text-sm">
             No review items yet. Complete study sessions to populate your review queue.
           </div>
         ) : (

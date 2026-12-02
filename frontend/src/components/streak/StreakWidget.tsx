@@ -37,7 +37,7 @@ export default function StreakWidget({ streak }: StreakWidgetProps) {
       <motion.section
         variants={itemEntranceVariants}
         {...cardHoverProps}
-        className="rounded-2xl bg-white dark:bg-zinc-900/40 backdrop-blur-md border border-slate-200/80 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-white/[0.12] p-5 sm:p-6 xl:p-7 space-y-4 xl:space-y-5 transition-colors duration-200 shadow-sm dark:shadow-none"
+        className="rounded-2xl bg-white dark:bg-zinc-900/40 backdrop-blur-md border border-slate-200/80 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-white/[0.12] p-4 sm:p-5 2xl:p-7 space-y-4 2xl:space-y-5 transition-colors duration-200 shadow-sm dark:shadow-none"
       >
         <div className="flex items-center justify-between">
           <div>
@@ -87,7 +87,7 @@ export default function StreakWidget({ streak }: StreakWidgetProps) {
     <motion.section
       variants={itemEntranceVariants}
       {...cardHoverProps}
-      className="rounded-2xl bg-white dark:bg-zinc-900/40 backdrop-blur-md border border-slate-200/80 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-white/[0.12] p-5 sm:p-6 xl:p-7 space-y-4 xl:space-y-5 transition-colors duration-200 shadow-sm dark:shadow-none"
+      className="rounded-2xl bg-white dark:bg-zinc-900/40 backdrop-blur-md border border-slate-200/80 dark:border-white/[0.08] hover:border-slate-300 dark:hover:border-white/[0.12] p-4 sm:p-5 2xl:p-7 space-y-4 2xl:space-y-5 transition-colors duration-200 shadow-sm dark:shadow-none"
     >
       {/* Header */}
       <div className="flex items-center justify-between">
